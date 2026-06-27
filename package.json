@@ -1,0 +1,32 @@
+{
+  "name": "lyrics-video-gen",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Audioreactive AI lyric-video generation pipeline (song.json + mp3 -> mp4) built on Remotion + fal.",
+  "scripts": {
+    "make": "tsx src/cli/make.ts",
+    "ingest": "tsx src/ingest.ts",
+    "director": "tsx src/director/index.ts",
+    "generate": "tsx src/assets/generate.ts",
+    "studio": "remotion studio src/remotion/index.ts",
+    "test": "node --import tsx --test 'src/**/*.test.ts'"
+  },
+  "dependencies": {
+    "@fal-ai/client": "^1.6.0",
+    "@remotion/bundler": "^4.0.0",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/google-fonts": "^4.0.484",
+    "@remotion/renderer": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

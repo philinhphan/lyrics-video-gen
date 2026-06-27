@@ -1,0 +1,363 @@
+{
+  "audioId": 667784,
+  "style": {
+    "palette": [
+      "#080c19",
+      "#14243c",
+      "#2d5a89",
+      "#89baf0",
+      "#ffd3e1"
+    ],
+    "grain": 0.45,
+    "vignette": 0.5,
+    "typography": {
+      "family": "Fraunces, serif",
+      "weight": 500,
+      "case": "title"
+    },
+    "motionFeel": "drift"
+  },
+  "scenes": [
+    {
+      "id": "s000",
+      "start": 0,
+      "end": 5.1,
+      "segmentLabel": "intro",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. An evocative intro interlude with no spoken lyric — let the environment carry the emotion. establishing wide shot, building anticipation. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 67784
+    },
+    {
+      "id": "s001",
+      "start": 5.1,
+      "end": 10.28,
+      "segmentLabel": "intro",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. An evocative intro interlude with no spoken lyric — let the environment carry the emotion. establishing wide shot, building anticipation. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 67785
+    },
+    {
+      "id": "s002",
+      "start": 10.28,
+      "end": 15.46,
+      "segmentLabel": "intro",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. An evocative intro interlude with no spoken lyric — let the environment carry the emotion. establishing wide shot, building anticipation. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 67786
+    },
+    {
+      "id": "s003",
+      "start": 15.46,
+      "end": 21,
+      "segmentLabel": "intro",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. An evocative intro interlude with no spoken lyric — let the environment carry the emotion. establishing wide shot, building anticipation. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 67787
+    },
+    {
+      "id": "s004",
+      "start": 21,
+      "end": 26.72,
+      "segmentLabel": "verse",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"The night\". intimate narrative framing. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 67788
+    },
+    {
+      "id": "s005",
+      "start": 26.72,
+      "end": 31.9,
+      "segmentLabel": "verse",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"gently falls.\". intimate narrative framing. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 67789
+    },
+    {
+      "id": "s006",
+      "start": 31.9,
+      "end": 37.82,
+      "segmentLabel": "verse",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"The light\". intimate narrative framing. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 67790
+    },
+    {
+      "id": "s007",
+      "start": 37.82,
+      "end": 43,
+      "segmentLabel": "verse",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"The light is what we saw.\". intimate narrative framing. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 67791
+    },
+    {
+      "id": "s008",
+      "start": 43,
+      "end": 48.5,
+      "segmentLabel": "pre_chorus",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"But when it rains,\". rising tension, tightening focus. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "slow-push",
+      "transition": "flash",
+      "seed": 67792
+    },
+    {
+      "id": "s009",
+      "start": 48.5,
+      "end": 54,
+      "segmentLabel": "pre_chorus",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"But when it rains, it washes away the pain. Then it drains\". rising tension, tightening focus. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 67793
+    },
+    {
+      "id": "s010",
+      "start": 54,
+      "end": 59.2,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"Then it drains into the ocean.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "slow-push",
+      "transition": "flash",
+      "seed": 67794
+    },
+    {
+      "id": "s011",
+      "start": 59.2,
+      "end": 65,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"And the day is all we could say.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 67795
+    },
+    {
+      "id": "s012",
+      "start": 65,
+      "end": 69.6,
+      "segmentLabel": "instrumental",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"is all we could say.\". immersive environmental tableau. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "subtle handheld sway, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 67796
+    },
+    {
+      "id": "s013",
+      "start": 69.6,
+      "end": 74.12,
+      "segmentLabel": "instrumental",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. An evocative instrumental interlude with no spoken lyric — let the environment carry the emotion. immersive environmental tableau. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "subtle handheld sway, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 67797
+    },
+    {
+      "id": "s014",
+      "start": 74.12,
+      "end": 78.58,
+      "segmentLabel": "instrumental",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. An evocative instrumental interlude with no spoken lyric — let the environment carry the emotion. immersive environmental tableau. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "subtle handheld sway, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 67798
+    },
+    {
+      "id": "s015",
+      "start": 78.58,
+      "end": 83.04,
+      "segmentLabel": "instrumental",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"As you\". immersive environmental tableau. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "subtle handheld sway, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 67799
+    },
+    {
+      "id": "s016",
+      "start": 83.04,
+      "end": 88,
+      "segmentLabel": "instrumental",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"As you\". immersive environmental tableau. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "subtle handheld sway, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 67800
+    },
+    {
+      "id": "s017",
+      "start": 88,
+      "end": 92.7,
+      "segmentLabel": "verse",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"As you\". intimate narrative framing. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 67801
+    },
+    {
+      "id": "s018",
+      "start": 92.7,
+      "end": 98,
+      "segmentLabel": "verse",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"As you cry,\". intimate narrative framing. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 67802
+    },
+    {
+      "id": "s019",
+      "start": 98,
+      "end": 103.02,
+      "segmentLabel": "bridge",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"remember why. Lights in the sky\". reflective turning point, shift in perspective. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "subtle handheld sway, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 67803
+    },
+    {
+      "id": "s020",
+      "start": 103.02,
+      "end": 108,
+      "segmentLabel": "bridge",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"blowing our minds. Teleport to another dimension.\". reflective turning point, shift in perspective. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "subtle handheld sway, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 67804
+    },
+    {
+      "id": "s021",
+      "start": 108,
+      "end": 113,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"Teleport to another dimension. Mission abort, beyond religion. Yet within.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "slow-push",
+      "transition": "flash",
+      "seed": 67805
+    },
+    {
+      "id": "s022",
+      "start": 113,
+      "end": 118,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"Yet within.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 67806
+    },
+    {
+      "id": "s023",
+      "start": 118,
+      "end": 123,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"The day\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 67807
+    },
+    {
+      "id": "s024",
+      "start": 123,
+      "end": 128,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. This moment visualizes the lyric: \"is all we could say.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 67808
+    },
+    {
+      "id": "s025",
+      "start": 128,
+      "end": 132.83333333333334,
+      "segmentLabel": "outro",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. An evocative outro interlude with no spoken lyric — let the environment carry the emotion. resolving, slowly fading, lingering. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow camera pull-back revealing the wider scene, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "pull-back",
+      "transition": "crossfade",
+      "seed": 67809
+    },
+    {
+      "id": "s026",
+      "start": 132.83333333333334,
+      "end": 137.66666666666666,
+      "segmentLabel": "outro",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. An evocative outro interlude with no spoken lyric — let the environment carry the emotion. resolving, slowly fading, lingering. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow camera pull-back revealing the wider scene, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "pull-back",
+      "transition": "crossfade",
+      "seed": 67810
+    },
+    {
+      "id": "s027",
+      "start": 137.66666666666666,
+      "end": 142.5,
+      "segmentLabel": "outro",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. An evocative outro interlude with no spoken lyric — let the environment carry the emotion. resolving, slowly fading, lingering. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow camera pull-back revealing the wider scene, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "pull-back",
+      "transition": "crossfade",
+      "seed": 67811
+    },
+    {
+      "id": "s028",
+      "start": 142.5,
+      "end": 147.04,
+      "segmentLabel": "outro",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. An evocative outro interlude with no spoken lyric — let the environment carry the emotion. resolving, slowly fading, lingering. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow camera pull-back revealing the wider scene, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "pull-back",
+      "transition": "crossfade",
+      "seed": 67812
+    },
+    {
+      "id": "s029",
+      "start": 147.04,
+      "end": 151.86,
+      "segmentLabel": "outro",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. An evocative outro interlude with no spoken lyric — let the environment carry the emotion. resolving, slowly fading, lingering. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow camera pull-back revealing the wider scene, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "pull-back",
+      "transition": "crossfade",
+      "seed": 67813
+    },
+    {
+      "id": "s030",
+      "start": 151.86,
+      "end": 157,
+      "segmentLabel": "outro",
+      "imagePrompt": "A young man wanders through a neon-lit city at night in the pouring rain. The puddles vividly reflect surreal, distorted memories of his past, capturing a melancholic and deeply reflective atmosphere. An evocative outro interlude with no spoken lyric — let the environment carry the emotion. resolving, slowly fading, lingering. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow camera pull-back revealing the wider scene, flowing energy, consistent with: A nostalgic indie pop track featuring atmospheric synths and emotive vocals reflecting on fleeting memories.",
+      "motion": "pull-back",
+      "transition": "crossfade",
+      "seed": 67814
+    }
+  ]
+}

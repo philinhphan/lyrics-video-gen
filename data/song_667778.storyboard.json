@@ -1,0 +1,319 @@
+{
+  "audioId": 667778,
+  "style": {
+    "palette": [
+      "#09070f",
+      "#1c0b34",
+      "#8923b5",
+      "#fb259b",
+      "#25e0eb"
+    ],
+    "grain": 0.25,
+    "vignette": 0.55,
+    "typography": {
+      "family": "Archivo, sans-serif",
+      "weight": 900,
+      "case": "upper"
+    },
+    "motionFeel": "frenetic"
+  },
+  "scenes": [
+    {
+      "id": "s000",
+      "start": 0,
+      "end": 4.74,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"Back off. I'll speak for my life. Let that girl speak for your life. We could all speak for my life.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "dynamic parallax with foreground and background moving at different speeds, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "parallax",
+      "transition": "flash",
+      "seed": 67778
+    },
+    {
+      "id": "s001",
+      "start": 4.74,
+      "end": 9.42,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"We could all speak for my life. We could speak for your life. We could all speak for my life.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "dynamic parallax with foreground and background moving at different speeds, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "parallax",
+      "transition": "crossfade",
+      "seed": 67779
+    },
+    {
+      "id": "s002",
+      "start": 9.42,
+      "end": 14,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"Let girl speak for your life. We could all speak for my life. We could speak for your life.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "dynamic parallax with foreground and background moving at different speeds, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "parallax",
+      "transition": "crossfade",
+      "seed": 67780
+    },
+    {
+      "id": "s003",
+      "start": 14,
+      "end": 19.26,
+      "segmentLabel": "verse",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"We could speak for your life. No show, no babe, no woman.\". intimate narrative framing. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 67781
+    },
+    {
+      "id": "s004",
+      "start": 19.26,
+      "end": 24.42,
+      "segmentLabel": "verse",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"No show, no babe, no woman. No show, no babe, no woman.\". intimate narrative framing. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 67782
+    },
+    {
+      "id": "s005",
+      "start": 24.42,
+      "end": 30.04,
+      "segmentLabel": "verse",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"No show, no babe, no woman. No show, no babe. Okay, everybody sees.\". intimate narrative framing. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 67783
+    },
+    {
+      "id": "s006",
+      "start": 30.04,
+      "end": 35.68,
+      "segmentLabel": "verse",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"Okay, everybody sees. Okay, everybody knows. What you see is what you getting, getting.\". intimate narrative framing. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 67784
+    },
+    {
+      "id": "s007",
+      "start": 35.68,
+      "end": 41,
+      "segmentLabel": "verse",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"What you see is what you getting, getting. Okay, everybody's needs. What you giving up to be?\". intimate narrative framing. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 67785
+    },
+    {
+      "id": "s008",
+      "start": 41,
+      "end": 45.52,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"The time is of the essence that you get it. Back off.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "dynamic parallax with foreground and background moving at different speeds, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "parallax",
+      "transition": "flash",
+      "seed": 67786
+    },
+    {
+      "id": "s009",
+      "start": 45.52,
+      "end": 50.68,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"I'll speak for my life. That girl speak for your life. We could all speak for my life.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "dynamic parallax with foreground and background moving at different speeds, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "parallax",
+      "transition": "crossfade",
+      "seed": 67787
+    },
+    {
+      "id": "s010",
+      "start": 50.68,
+      "end": 55,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"We could speak for your life. We could all my life. That girl speak for your life.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "dynamic parallax with foreground and background moving at different speeds, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "parallax",
+      "transition": "crossfade",
+      "seed": 67788
+    },
+    {
+      "id": "s011",
+      "start": 55,
+      "end": 60.98,
+      "segmentLabel": "breakdown",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"That girl speak for your life. We could all speak for my life. We could speak for your life. Down at the bar.\". stripped-back, stark, suspended. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "subtle handheld sway, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 67789
+    },
+    {
+      "id": "s012",
+      "start": 60.98,
+      "end": 67,
+      "segmentLabel": "breakdown",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"Down at the bar. Uh-huh, I said down at the bar. Uh-huh, I said down at the\". stripped-back, stark, suspended. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "subtle handheld sway, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 67790
+    },
+    {
+      "id": "s013",
+      "start": 67,
+      "end": 71.76,
+      "segmentLabel": "verse",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"Uh-huh, I said down at the\". intimate narrative framing. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 67791
+    },
+    {
+      "id": "s014",
+      "start": 71.76,
+      "end": 76.33333333333333,
+      "segmentLabel": "verse",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"Uh-huh, I said down at the bar. Back off.\". intimate narrative framing. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 67792
+    },
+    {
+      "id": "s015",
+      "start": 76.33333333333333,
+      "end": 81,
+      "segmentLabel": "verse",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"We could\". intimate narrative framing. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 67793
+    },
+    {
+      "id": "s016",
+      "start": 81,
+      "end": 85.36,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"speak for\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "dynamic parallax with foreground and background moving at different speeds, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "parallax",
+      "transition": "flash",
+      "seed": 67794
+    },
+    {
+      "id": "s017",
+      "start": 85.36,
+      "end": 90.04,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"speak for your life.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "dynamic parallax with foreground and background moving at different speeds, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "parallax",
+      "transition": "crossfade",
+      "seed": 67795
+    },
+    {
+      "id": "s018",
+      "start": 90.04,
+      "end": 94,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"Oh, we got new blood.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "dynamic parallax with foreground and background moving at different speeds, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "parallax",
+      "transition": "crossfade",
+      "seed": 67796
+    },
+    {
+      "id": "s019",
+      "start": 94,
+      "end": 98.66666666666667,
+      "segmentLabel": "bridge",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"Oh, we got new blood. Oh, we 'bout to get it.\". reflective turning point, shift in perspective. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "subtle handheld sway, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 67797
+    },
+    {
+      "id": "s020",
+      "start": 98.66666666666667,
+      "end": 103.33333333333333,
+      "segmentLabel": "bridge",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"Yeah.\". reflective turning point, shift in perspective. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "subtle handheld sway, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 67798
+    },
+    {
+      "id": "s021",
+      "start": 103.33333333333333,
+      "end": 108,
+      "segmentLabel": "bridge",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"Back off. I'll speak for my life. That, that girl speak for your life.\". reflective turning point, shift in perspective. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "subtle handheld sway, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 67799
+    },
+    {
+      "id": "s022",
+      "start": 108,
+      "end": 112.54,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"That, that girl speak for your life. We could all speak for my life. We could speak for your life. We could all speak for my life.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "dynamic parallax with foreground and background moving at different speeds, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "parallax",
+      "transition": "flash",
+      "seed": 67800
+    },
+    {
+      "id": "s023",
+      "start": 112.54,
+      "end": 116.3,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"We could all speak for my life. That girl speak for your life.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "dynamic parallax with foreground and background moving at different speeds, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "parallax",
+      "transition": "crossfade",
+      "seed": 67801
+    },
+    {
+      "id": "s024",
+      "start": 116.3,
+      "end": 121,
+      "segmentLabel": "chorus",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"We could all speak for my life. We could speak for your life. I said, I don't know how.\". climactic full-energy hero shot. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "dynamic parallax with foreground and background moving at different speeds, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "parallax",
+      "transition": "crossfade",
+      "seed": 67802
+    },
+    {
+      "id": "s025",
+      "start": 121,
+      "end": 125.68,
+      "segmentLabel": "outro",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"I said, I don't know how. I said, I don't know how.\". resolving, slowly fading, lingering. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow camera pull-back revealing the wider scene, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "pull-back",
+      "transition": "crossfade",
+      "seed": 67803
+    },
+    {
+      "id": "s026",
+      "start": 125.68,
+      "end": 130,
+      "segmentLabel": "outro",
+      "imagePrompt": "A stylish woman in a monochrome outfit dances robotically in an underground concrete bunker. Flashing neon lights emphasize the pulsing rhythm as she confidently stares down the camera, backed by synchronized dancers. This moment visualizes the lyric: \"I said, I don't know how. I said, I don't know how.\". resolving, slowly fading, lingering. high-contrast neon-lit editorial photography, magenta and cyan rim lighting, glossy reflective surfaces, bold fashion styling, crisp, photorealistic.",
+      "videoPrompt": "slow camera pull-back revealing the wider scene, explosive energy, consistent with: An upbeat electro-pop track featuring deadpan female vocals delivering assertive, repetitive lyrics over a tight beat.",
+      "motion": "pull-back",
+      "transition": "crossfade",
+      "seed": 67804
+    }
+  ]
+}

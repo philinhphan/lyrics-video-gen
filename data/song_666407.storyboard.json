@@ -1,0 +1,319 @@
+{
+  "audioId": 666407,
+  "style": {
+    "palette": [
+      "#09090a",
+      "#18161a",
+      "#3f3227",
+      "#9a6328",
+      "#f2aa43"
+    ],
+    "grain": 0.85,
+    "vignette": 0.8,
+    "typography": {
+      "family": "Anton, sans-serif",
+      "weight": 800,
+      "case": "upper"
+    },
+    "motionFeel": "punchy"
+  },
+  "scenes": [
+    {
+      "id": "s000",
+      "start": 0,
+      "end": 4.82,
+      "segmentLabel": "intro",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Woke up\". establishing wide shot, building anticipation. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 66407
+    },
+    {
+      "id": "s001",
+      "start": 4.82,
+      "end": 10,
+      "segmentLabel": "intro",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Woke up\". establishing wide shot, building anticipation. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 66408
+    },
+    {
+      "id": "s002",
+      "start": 10,
+      "end": 15,
+      "segmentLabel": "verse",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Woke up in the car, glass on my shirt. Neck on fire, can't even turn.\". intimate narrative framing. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 66409
+    },
+    {
+      "id": "s003",
+      "start": 15,
+      "end": 20,
+      "segmentLabel": "verse",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Neck on fire, can't even turn. Doctor bills came, rent due tomorrow. I don't know how I'm gonna pay.\". intimate narrative framing. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 66410
+    },
+    {
+      "id": "s004",
+      "start": 20,
+      "end": 25.28,
+      "segmentLabel": "verse",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"I don't know how I'm gonna pay. Mama on the phone, I say I'm fine, but my hands shake so bad I can't hold the line. They hit me from behind, now I limp when I walk.\". intimate narrative framing. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 66411
+    },
+    {
+      "id": "s005",
+      "start": 25.28,
+      "end": 30,
+      "segmentLabel": "verse",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"They hit me from behind, now I limp when I walk. Every step hurts, can't even talk. Can't sleep at night, the pain too loud.\". intimate narrative framing. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 66412
+    },
+    {
+      "id": "s006",
+      "start": 30,
+      "end": 34.92,
+      "segmentLabel": "pre_chorus",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Can't sleep at night, the pain too loud. One wrong move and I lose it all. Time running out, I'm scared as hell.\". rising tension, tightening focus. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "slow-push",
+      "transition": "flash",
+      "seed": 66413
+    },
+    {
+      "id": "s007",
+      "start": 34.92,
+      "end": 40,
+      "segmentLabel": "pre_chorus",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Time running out, I'm scared as hell. These bills gon' bury me, I can tell. I-I got hit hard, now I can't breathe.\". rising tension, tightening focus. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 66414
+    },
+    {
+      "id": "s008",
+      "start": 40,
+      "end": 45,
+      "segmentLabel": "chorus",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"I-I got hit hard, now I can't breathe. Everything hurting, I'm on my knees. Need help bad, I don't know what to do.\". climactic full-energy hero shot. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "slow-push",
+      "transition": "flash",
+      "seed": 66415
+    },
+    {
+      "id": "s009",
+      "start": 45,
+      "end": 50,
+      "segmentLabel": "chorus",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Need help bad, I don't know what to do. Before these bills take everything from me. I got hit hard, I got hit hard.\". climactic full-energy hero shot. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 66416
+    },
+    {
+      "id": "s010",
+      "start": 50,
+      "end": 55.4,
+      "segmentLabel": "chorus",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"I got hit hard, I got hit hard. Can't breathe, can't breathe, can't breathe. Need help bad right now.\". climactic full-energy hero shot. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 66417
+    },
+    {
+      "id": "s011",
+      "start": 55.4,
+      "end": 60,
+      "segmentLabel": "chorus",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Need help bad right now. Before these bills take it all. Take it all.\". climactic full-energy hero shot. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 66418
+    },
+    {
+      "id": "s012",
+      "start": 60,
+      "end": 65.06,
+      "segmentLabel": "interlude",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Take it all.\". transitional atmospheric beat. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "subtle handheld sway, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 66419
+    },
+    {
+      "id": "s013",
+      "start": 65.06,
+      "end": 70,
+      "segmentLabel": "interlude",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Slipped on wet floor, leg went out fast. Now I can't work, can't even pick up my son.\". transitional atmospheric beat. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "subtle handheld sway, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 66420
+    },
+    {
+      "id": "s014",
+      "start": 70,
+      "end": 74.68,
+      "segmentLabel": "verse",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Now I can't work, can't even pick up my son. Kids keep staring, asking what's wrong with dad.\". intimate narrative framing. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 66421
+    },
+    {
+      "id": "s015",
+      "start": 74.68,
+      "end": 80,
+      "segmentLabel": "verse",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Kids keep staring, asking what's wrong with dad. I smile, but inside I feel like trash. One bad step, flipped my whole life. Can't even stand up without wanting to cry.\". intimate narrative framing. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 66422
+    },
+    {
+      "id": "s016",
+      "start": 80,
+      "end": 85,
+      "segmentLabel": "verse",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Can't even stand up without wanting to cry. Scared every morning I'll never get right. Scared I'll stay broken for the rest of my life.\". intimate narrative framing. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 66423
+    },
+    {
+      "id": "s017",
+      "start": 85,
+      "end": 90,
+      "segmentLabel": "verse",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Scared I'll stay broken for the rest of my life. Hey, if this sound like your life right now, if the pain\". intimate narrative framing. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "gentle floating camera drift, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "drift",
+      "transition": "crossfade",
+      "seed": 66424
+    },
+    {
+      "id": "s018",
+      "start": 90,
+      "end": 95,
+      "segmentLabel": "bridge",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Hey, if this sound like your life right now, if the pain won't quit and they dragging it out, you ain't gotta stay stuck, you ain't gotta break. Pick up that phone for your own sake.\". reflective turning point, shift in perspective. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "subtle handheld sway, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 66425
+    },
+    {
+      "id": "s019",
+      "start": 95,
+      "end": 100,
+      "segmentLabel": "bridge",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Pick up that phone for your own sake. I got hit hard, now I can't breathe.\". reflective turning point, shift in perspective. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "subtle handheld sway, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "sway",
+      "transition": "crossfade",
+      "seed": 66426
+    },
+    {
+      "id": "s020",
+      "start": 100,
+      "end": 104.82,
+      "segmentLabel": "chorus",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Everything hurting, I'm on my knees. Need help bad, I don't know what to do. Before these bills take everything from me.\". climactic full-energy hero shot. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "slow-push",
+      "transition": "flash",
+      "seed": 66427
+    },
+    {
+      "id": "s021",
+      "start": 104.82,
+      "end": 109.64,
+      "segmentLabel": "chorus",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Before these bills take everything from me. I got hit hard, I got hit hard.\". climactic full-energy hero shot. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 66428
+    },
+    {
+      "id": "s022",
+      "start": 109.64,
+      "end": 115,
+      "segmentLabel": "chorus",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Can't breathe, can't breathe, can't breathe. Need help bad right now. Before these bills take it all.\". climactic full-energy hero shot. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 66429
+    },
+    {
+      "id": "s023",
+      "start": 115,
+      "end": 120,
+      "segmentLabel": "chorus",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Before these bills take it all. Take it all.\". climactic full-energy hero shot. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow cinematic push-in toward the subject, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "slow-push",
+      "transition": "crossfade",
+      "seed": 66430
+    },
+    {
+      "id": "s024",
+      "start": 120,
+      "end": 125.3,
+      "segmentLabel": "outro",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. This moment visualizes the lyric: \"Take it all.\". resolving, slowly fading, lingering. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow camera pull-back revealing the wider scene, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "pull-back",
+      "transition": "crossfade",
+      "seed": 66431
+    },
+    {
+      "id": "s025",
+      "start": 125.3,
+      "end": 131.34,
+      "segmentLabel": "outro",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. An evocative outro interlude with no spoken lyric — let the environment carry the emotion. resolving, slowly fading, lingering. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow camera pull-back revealing the wider scene, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "pull-back",
+      "transition": "crossfade",
+      "seed": 66432
+    },
+    {
+      "id": "s026",
+      "start": 131.34,
+      "end": 136.87997916666666,
+      "segmentLabel": "outro",
+      "imagePrompt": "The music video follows a young man struggling through daily tasks while heavily bandaged after a crash. It features dynamic cuts between his painful reality, piling medical bills, and chaotic, slow-motion flashbacks of the accident. An evocative outro interlude with no spoken lyric — let the environment carry the emotion. resolving, slowly fading, lingering. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic.",
+      "videoPrompt": "slow camera pull-back revealing the wider scene, driving energy, consistent with: A gritty rap song detailing the painful aftermath and financial struggle of a severe car accident.",
+      "motion": "pull-back",
+      "transition": "crossfade",
+      "seed": 66433
+    }
+  ]
+}
