@@ -57,15 +57,16 @@ export const LyricLayer: React.FC<{ timeline: Timeline; style: StyleSpec }> = ({
           textAlign: "center",
           maxWidth: "84%",
           padding: "0 8% 10%",
-          textTransform: caseFn(style.typography.case),
           letterSpacing: style.typography.case === "upper" ? "0.015em" : "0",
           color: "#fff",
         }}
       >
         {line.words.length > 0 ? (
-          line.words.map((w, i) => <KaraokeWord key={i} word={w} t={t} accent={accent} />)
+          line.words.map((w, i) => (
+            <KaraokeWord key={i} word={w} t={t} accent={accent} caseMode={style.typography.case} />
+          ))
         ) : (
-          <PlainWord text={line.text} accent={accent} />
+          <PlainWord text={line.text} accent={accent} caseMode={style.typography.case} />
         )}
       </div>
     </AbsoluteFill>
@@ -76,13 +77,24 @@ export const LyricLayer: React.FC<{ timeline: Timeline; style: StyleSpec }> = ({
 // (legible), and a bright overlay copy is revealed left-to-right by clipping its
 // width to the sung progress. Both are solid colors -- no background-clip:text,
 // which renders transparent in headless Chromium.
-const KaraokeWord: React.FC<{ word: Word; t: number; accent: string }> = ({ word, t, accent }) => {
+const KaraokeWord: React.FC<{
+  word: Word;
+  t: number;
+  accent: string;
+  caseMode: StyleSpec["typography"]["case"];
+}> = ({ word, t, accent, caseMode }) => {
   const span = word.end - word.start;
   const prog = span > 0.02 ? clamp01((t - word.start) / span) : t >= word.start ? 1 : 0;
   const isCurrent = t >= word.start && t < word.end;
   const glow = isCurrent ? 1 : prog >= 1 ? 0.4 : 0;
   const baseShadow = "0 4px 22px rgba(0,0,0,0.92), 0 2px 4px rgba(0,0,0,0.95)";
+  const overlayShadow =
+    glow > 0 ? `${baseShadow}, 0 0 ${22 * glow}px ${hexA(accent, 0.9 * glow)}` : baseShadow;
+  const text = applyCase(word.text, caseMode);
 
+  // A hidden in-flow copy sizes the box; the dim base and the bright (clipped)
+  // overlay are BOTH absolutely positioned at the same origin, so they align
+  // pixel-for-pixel (no ghost) and render identical text (no casing mismatch).
   return (
     <span
       style={{
@@ -93,9 +105,10 @@ const KaraokeWord: React.FC<{ word: Word; t: number; accent: string }> = ({ word
         whiteSpace: "nowrap",
       }}
     >
-      {/* dim base (unsung) */}
-      <span style={{ color: "rgba(255,255,255,0.6)", textShadow: baseShadow }}>{word.text}</span>
-      {/* bright overlay (sung), revealed by width */}
+      <span style={{ visibility: "hidden" }}>{text}</span>
+      <span style={{ position: "absolute", left: 0, top: 0, color: "rgba(255,255,255,0.6)", textShadow: baseShadow }}>
+        {text}
+      </span>
       <span
         style={{
           position: "absolute",
@@ -105,20 +118,23 @@ const KaraokeWord: React.FC<{ word: Word; t: number; accent: string }> = ({ word
           overflow: "hidden",
           whiteSpace: "nowrap",
           color: "#fff",
-          textShadow:
-            glow > 0 ? `${baseShadow}, 0 0 ${22 * glow}px ${hexA(accent, 0.9 * glow)}` : baseShadow,
+          textShadow: overlayShadow,
         }}
       >
-        {word.text}
+        {text}
       </span>
     </span>
   );
 };
 
 // Fallback when a line has no usable word timings.
-const PlainWord: React.FC<{ text: string; accent: string }> = ({ text, accent }) => (
+const PlainWord: React.FC<{ text: string; accent: string; caseMode: StyleSpec["typography"]["case"] }> = ({
+  text,
+  accent,
+  caseMode,
+}) => (
   <span style={{ textShadow: `0 4px 22px rgba(0,0,0,0.92), 0 0 18px ${hexA(accent, 0.4)}` }}>
-    {text}
+    {applyCase(text, caseMode)}
   </span>
 );
 
@@ -130,8 +146,14 @@ function lineFontSize(text: string): number {
   return 86;
 }
 
-function caseFn(c: StyleSpec["typography"]["case"]): "uppercase" | "capitalize" | "none" {
-  return c === "upper" ? "uppercase" : c === "title" ? "capitalize" : "none";
+// Apply case in JS (not CSS text-transform) so the two stacked karaoke copies
+// render byte-identical text. CSS text-transform:capitalize was applied to the
+// in-flow base but NOT the absolutely-positioned overlay, so sung words showed
+// lowercase (overlay) while unsung showed Capitalized (base) — the doubling bug.
+function applyCase(s: string, mode: StyleSpec["typography"]["case"]): string {
+  if (mode === "upper") return s.toUpperCase();
+  if (mode === "title") return s.replace(/\b([a-z])/g, (_, c: string) => c.toUpperCase());
+  return s;
 }
 
 function hexA(hex: string, alpha: number): string {
