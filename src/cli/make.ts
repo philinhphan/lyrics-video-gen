@@ -6,12 +6,15 @@
 
 import { bundle } from "@remotion/bundler";
 import { renderMedia, selectComposition } from "@remotion/renderer";
-import { copyFileSync, mkdirSync, writeFileSync, existsSync, readFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { basename, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildTimeline, loadRawSong } from "../ingest.ts";
 import { buildStoryboard } from "../director/index.ts";
+import { loadEnv } from "../env.ts";
 import type { AssetManifest, RenderProps, Tier } from "../types.ts";
+
+loadEnv();
 
 function parseArgs(argv: string[]) {
   const a: Record<string, string> = {};
@@ -46,17 +49,14 @@ async function main() {
   copyFileSync(audioPath, `public/audio/${id}.mp3`);
   const audioSrc = `audio/${id}.mp3`;
 
-  // [2] assets (only for AI tiers; dynamic import keeps fal out of offline runs)
+  // [2] assets (only for AI tiers; dynamic import keeps fal out of offline runs).
+  // generateAssets is cheap when clips already exist (per-scene hash cache), so we
+  // always call it — it fills any missing scenes and writes a complete manifest.
   let assets: AssetManifest = {};
   if (tier !== "offline") {
-    const manifestPath = `data/${id}.assets.json`;
-    if (!existsSync(manifestPath)) {
-      const { generateAssets } = await import("../assets/generate.ts");
-      assets = await generateAssets(storyboard, tier, id);
-    } else {
-      assets = JSON.parse(readFileSync(manifestPath, "utf-8"));
-      console.log(`[make] reusing cached asset manifest ${manifestPath} (${Object.keys(assets).length} scenes)`);
-    }
+    const { generateAssets } = await import("../assets/generate.ts");
+    const limit = args.limit ? parseInt(args.limit, 10) : undefined;
+    assets = await generateAssets(storyboard, tier, id, limit);
   }
 
   const inputProps: RenderProps = { timeline, storyboard, tier, audioSrc, assets };
@@ -68,8 +68,16 @@ async function main() {
 
   const composition = await selectComposition({ serveUrl, id: "lyric-video", inputProps });
   mkdirSync(outDir, { recursive: true });
-  const outputLocation = `${outDir}/${id}.mp4`;
-  console.log(`[make] rendering ${composition.durationInFrames} frames @ ${composition.fps}fps (${tier})...`);
+
+  // --seconds N renders only the first N seconds (fast preview of the look).
+  const seconds = args.seconds ? parseInt(args.seconds, 10) : undefined;
+  const frameRange: [number, number] | undefined = seconds
+    ? [0, Math.min(composition.durationInFrames - 1, Math.round(seconds * composition.fps))]
+    : undefined;
+  const outputLocation = `${outDir}/${id}${seconds ? "_preview" : ""}.mp4`;
+  console.log(
+    `[make] rendering ${frameRange ? frameRange[1] + 1 : composition.durationInFrames} frames @ ${composition.fps}fps (${tier})...`
+  );
 
   let lastPct = -1;
   await renderMedia({
@@ -79,6 +87,7 @@ async function main() {
     outputLocation,
     inputProps,
     audioCodec: "aac",
+    frameRange,
     onProgress: ({ progress }) => {
       const pct = Math.floor(progress * 100);
       if (pct !== lastPct && pct % 5 === 0) {

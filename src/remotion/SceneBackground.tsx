@@ -55,8 +55,12 @@ const SceneClip: React.FC<{
   const durFrames = Math.round((scene.end - scene.start) * fps);
 
   const opacity = fadeIn > 0 ? interpolate(frame, [0, fadeIn], [0, 1], { extrapolateRight: "clamp" }) : 1;
-  const { scale, tx, ty } = kenBurns(scene.motion, frame, durFrames);
-  const transform = `scale(${scale}) translate(${tx}%, ${ty}%)`;
+  // AI video clips already carry camera motion -> only a gentle scale to hide
+  // crossfade seams. Stills get the full Ken-Burns move.
+  const p = durFrames > 0 ? frame / durFrames : 0;
+  const kb =
+    asset?.kind === "video" ? { scale: 1.03 + 0.03 * p, tx: 0, ty: 0 } : kenBurns(scene.motion, frame, durFrames);
+  const transform = `scale(${kb.scale}) translate(${kb.tx}%, ${kb.ty}%)`;
 
   let media: React.ReactNode;
   if (asset?.kind === "video") {

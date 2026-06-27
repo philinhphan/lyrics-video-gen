@@ -6,3 +6,5 @@ public/assets/
 .env
 *.log
 .DS_Store
+data/*.assets.json
+
