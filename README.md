@@ -90,6 +90,9 @@ npm run generate -- --song lyric_video_songs_and_data/song_667784.json --tier vi
 npm run make -- --song lyric_video_songs_and_data/song_666407.json --tier video --seconds 6 --limit 2
 ```
 
+### AI clips are normalized for rendering
+Downloaded i2v clips are re-encoded to **constant 30 fps + all-intra** before compositing. AI video models emit long-GOP clips tuned for playback, but a frame-accurate compositor seeks randomly into them — which makes Remotion's `OffthreadVideo` intermittently hang. Normalizing every clip (the same reason editors transcode to ProRes/DNxHD) makes seeks single-frame and the render deterministic.
+
 ### Prompts are content-safe by design
 Image/video prompts are **lyric-free and sanitized**: each scene draws one coherent shot from a per-song bank of cinematic, single-subject descriptions (`SCENE_BANK` in `src/director/index.ts`), and a `sanitize()` denylist softens violence/medical/explicit terms so calls pass model content moderation. The synced **karaoke layer carries the actual words**; the imagery carries the mood. (A song about a car crash would otherwise trip the safety filter — and literal lyric prompts look worse anyway.)
 
