@@ -88,6 +88,11 @@ async function main() {
     inputProps,
     audioCodec: "aac",
     frameRange,
+    // Crossfade frames decode two OffthreadVideo clips at once. Under high
+    // concurrency that contends and intermittently hangs, so for the video tier
+    // we cap concurrency and give slow frames generous headroom.
+    timeoutInMilliseconds: 180000,
+    concurrency: tier === "video" ? 3 : null,
     onProgress: ({ progress }) => {
       const pct = Math.floor(progress * 100);
       if (pct !== lastPct && pct % 5 === 0) {
