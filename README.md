@@ -26,8 +26,10 @@ song.json + song.mp3
   │      FLUX.2 still → image-to-video, per scene, content-hash cached
   │
   └─[3] COMPOSITOR ──────►  out/<id>.mp4
-         Remotion: AI background + audioreactive overlays + karaoke lyrics + audio
+         Remotion: AI background + audioreactive overlays + kinetic lyric typography + audio
 ```
+
+**Lyrics** are shown as **big, centered kinetic phrases** (not a subtitle strip): each line is chunked into ≤4-word phrases (`phrasing.ts`) so they render large, punch in on the vocal, light up word-by-word, and sit under a radial spotlight scrim with a paint-order outline — legible over bright or dark footage. Hooks render larger.
 
 The **lyrics** and **audioreactive** layers are identical across every visual tier — only the *background source* changes. That's why the tier is a one-word switch, not three separate pipelines.
 
