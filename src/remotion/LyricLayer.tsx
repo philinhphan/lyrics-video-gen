@@ -1,6 +1,6 @@
 import { AbsoluteFill, Easing, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { useMemo } from "react";
-import type { StyleSpec, Timeline, Word } from "../types.ts";
+import type { Scene, StyleSpec, TextAnchor, Timeline, Word } from "../types.ts";
 import { beatEnvelope } from "./audioReactive.ts";
 import { resolveFont } from "./fonts.ts";
 import { activePhrase, buildPhrases, segmentLabelAt } from "./phrasing.ts";
@@ -8,10 +8,46 @@ import { activePhrase, buildPhrases, segmentLabelAt } from "./phrasing.ts";
 const PRE_ROLL = 0.3;
 const POST_HOLD = 0.32;
 
+// Per-anchor placement. Off-center columns are 46% wide pinned to a 6% gutter
+// (so they span 6%->52% or 48%->94%, always clear of the far bezel), the scrim
+// ellipse hugs only the text column, and transformOrigin sits at the outer edge so
+// the entrance/beat scale grows INWARD and never pushes past the frame.
+const GEO: Record<
+  TextAnchor,
+  {
+    posKey: "left" | "right";
+    posVal: string;
+    tx: string;
+    textAlign: "left" | "center" | "right";
+    maxWidthPct: number;
+    origin: string;
+    fontMul: number;
+    lh: number;
+    scrim: string;
+  }
+> = {
+  center: {
+    posKey: "left", posVal: "50%", tx: "-50%", textAlign: "center", maxWidthPct: 88, origin: "center center", fontMul: 1.0, lh: 1.04,
+    scrim: "radial-gradient(ellipse 68% 44% at 50% 51%, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.62) 42%, rgba(0,0,0,0.12) 66%, transparent 76%)",
+  },
+  left: {
+    posKey: "left", posVal: "6%", tx: "0", textAlign: "left", maxWidthPct: 46, origin: "left center", fontMul: 0.84, lh: 1.08,
+    scrim: "radial-gradient(ellipse 56% 50% at 30% 51%, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.6) 44%, rgba(0,0,0,0.12) 68%, transparent 78%)",
+  },
+  right: {
+    posKey: "right", posVal: "6%", tx: "0", textAlign: "right", maxWidthPct: 46, origin: "right center", fontMul: 0.84, lh: 1.08,
+    scrim: "radial-gradient(ellipse 56% 50% at 70% 51%, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.6) 44%, rgba(0,0,0,0.12) 68%, transparent 78%)",
+  },
+};
+
 // Big, centered, kinetic lyric typography. One short phrase at a time, punched
 // in on the vocal, words lighting up as sung. A radial "spotlight" scrim keeps
 // it legible over busy AI footage without a caption bar.
-export const LyricLayer: React.FC<{ timeline: Timeline; style: StyleSpec }> = ({ timeline, style }) => {
+export const LyricLayer: React.FC<{ timeline: Timeline; style: StyleSpec; scenes: Scene[] }> = ({
+  timeline,
+  style,
+  scenes,
+}) => {
   const frame = useCurrentFrame();
   const { fps, width } = useVideoConfig();
   const t = frame / fps;
@@ -19,7 +55,22 @@ export const LyricLayer: React.FC<{ timeline: Timeline; style: StyleSpec }> = ({
   const phrases = useMemo(() => buildPhrases(timeline.lines), [timeline]);
   const strongBeats = useMemo(() => timeline.beats.filter((b) => b.strong), [timeline]);
   const phrase = activePhrase(phrases, t, PRE_ROLL, POST_HOLD);
+  // Resolve the anchor ONCE per phrase. Only commit to an off-center side when the
+  // WHOLE phrase lives inside a single scene — if it spans a cut (e.g. a long held
+  // word), the background composition changes under it, so stay safely centered.
+  // Depends only on phrase identity, not the live frame, so it never jumps mid-phrase.
+  const desired = useMemo<TextAnchor>(() => {
+    if (!phrase) return "center";
+    const anchorAt = (tt: number) => scenes.find((s) => tt >= s.start && tt < s.end)?.textAnchor ?? "center";
+    const a0 = anchorAt(phrase.start);
+    return a0 === anchorAt(phrase.end) ? a0 : "center";
+  }, [phrase?.start, phrase?.end, scenes]);
   if (!phrase) return null;
+
+  // Take an off-center slot only when the phrase provably fits the narrow column;
+  // long phrases fall back to the safe full-width centered layout.
+  const anchor: TextAnchor = desired !== "center" && phrase.words.length > 5 ? "center" : desired;
+  const g = GEO[anchor];
 
   const isHook = /chorus|hook|drop/.test(segmentLabelAt(timeline.segments, phrase.start));
   const accent = style.palette[4];
@@ -45,32 +96,34 @@ export const LyricLayer: React.FC<{ timeline: Timeline; style: StyleSpec }> = ({
   });
   const scale = enter * (1 + beatEnvelope(strongBeats, frame, fps) * 0.022);
 
-  const fontSize = phraseFontSize(phrase.text, isHook, width);
+  // Base size, scaled down for narrow off-center columns, then clamped so the
+  // longest single word can never overflow the column width.
+  const base = phraseFontSize(phrase.text, isHook, width) * g.fontMul;
+  const colPx = (g.maxWidthPct / 100) * width * 0.94; // 0.94 leaves inner padding
+  const longest = Math.max(1, ...phrase.text.split(/\s+/).map((w) => w.length));
+  const fitPx = colPx / (longest * 0.62); // 0.62 ~= heavy display-weight glyph advance
+  const fontSize = Math.round(Math.min(base, fitPx));
   const caseMode = style.typography.case;
 
   return (
     <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
-      {/* radial spotlight scrim behind the text */}
-      <AbsoluteFill
-        style={{
-          opacity: op * 0.95,
-          background:
-            "radial-gradient(ellipse 68% 44% at 50% 51%, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.62) 42%, rgba(0,0,0,0.12) 66%, transparent 76%)",
-        }}
-      />
+      {/* radial spotlight scrim, hugging (and travelling with) the text column */}
+      <AbsoluteFill style={{ opacity: op * 0.95, background: g.scrim }} />
       <div
         style={{
           position: "absolute",
           top: "51%",
-          transform: `translateY(-50%) scale(${scale})`,
+          [g.posKey]: g.posVal,
+          transform: `translate(${g.tx}, -50%) scale(${scale})`,
+          transformOrigin: g.origin,
           opacity: op,
           filter: blur > 0.2 ? `blur(${blur}px)` : "none",
           fontFamily: resolveFont(style.typography.family),
           fontWeight: style.typography.weight,
           fontSize,
-          lineHeight: 1.04,
-          textAlign: "center",
-          maxWidth: "88%",
+          lineHeight: g.lh,
+          textAlign: g.textAlign,
+          maxWidth: `${g.maxWidthPct}%`,
           letterSpacing: caseMode === "upper" ? "0.012em" : "0",
           color: "#fff",
         }}
@@ -141,8 +194,10 @@ function phraseFontSize(text: string, isHook: boolean, width: number): number {
   return Math.round(s * (width / 1920));
 }
 
-// Apply case in JS so styling never diverges between elements.
+// Drop on-screen punctuation we don't want (commas/periods), then apply case in
+// JS so styling never diverges between elements. Apostrophes stay (CAN'T, I'M).
 function applyCase(s: string, mode: StyleSpec["typography"]["case"]): string {
+  s = s.replace(/[.,]/g, "");
   if (mode === "upper") return s.toUpperCase();
   if (mode === "title") return s.replace(/\b([a-z])/g, (_, c: string) => c.toUpperCase());
   return s;

@@ -83,6 +83,8 @@ export interface StyleSpec {
 
 export type TransitionKind = "crossfade" | "cut" | "flash";
 export type MotionKind = "slow-push" | "drift" | "parallax" | "pull-back" | "sway";
+// Where the LYRIC text sits; the AI subject is composed in the opposite third.
+export type TextAnchor = "left" | "center" | "right";
 
 export interface Scene {
   id: string;
@@ -93,6 +95,7 @@ export interface Scene {
   videoPrompt: string; // for image-to-video motion
   motion: MotionKind;
   transition: TransitionKind;
+  textAnchor: TextAnchor; // where lyrics sit; subject composed in the opposite third
   seed: number;
 }
 
@@ -117,4 +120,5 @@ export interface RenderProps {
   tier: Tier;
   audioSrc: string; // staticFile-relative path, e.g. "audio/song_666407.mp3"
   assets: AssetManifest; // empty in offline tier
+  title?: string; // optional opening title card (song data has no title field)
 }
