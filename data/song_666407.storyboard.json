@@ -23,10 +23,11 @@
       "start": 0,
       "end": 4.82,
       "segmentLabel": "intro",
-      "imagePrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. the main subject placed off to the left side of the frame using rule-of-thirds composition, one single natural coherent cinematic scene filling the whole frame edge to edge. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, the subject stays off to the left, the camera holds a steady framing of the single continuous scene, no text, no split screen.",
       "motion": "slow-push",
       "transition": "crossfade",
+      "textAnchor": "right",
       "seed": 66407
     },
     {
@@ -34,10 +35,11 @@
       "start": 4.82,
       "end": 10,
       "segmentLabel": "intro",
-      "imagePrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. the main subject placed off to the right side of the frame using rule-of-thirds composition, one single natural coherent cinematic scene filling the whole frame edge to edge. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, the subject stays off to the right, the camera holds a steady framing of the single continuous scene, no text, no split screen.",
       "motion": "slow-push",
       "transition": "crossfade",
+      "textAnchor": "left",
       "seed": 66408
     },
     {
@@ -45,10 +47,11 @@
       "start": 10,
       "end": 15,
       "segmentLabel": "verse",
-      "imagePrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. gentle floating camera drift, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. gentle floating camera drift, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "drift",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66409
     },
     {
@@ -56,10 +59,11 @@
       "start": 15,
       "end": 20,
       "segmentLabel": "verse",
-      "imagePrompt": "a lone silhouette waiting under a single sodium streetlight on an empty wet sidewalk at night. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a lone silhouette waiting under a single sodium streetlight on an empty wet sidewalk at night. gentle floating camera drift, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a lone silhouette waiting under a single sodium streetlight on an empty wet sidewalk at night. the main subject placed off to the left side of the frame using rule-of-thirds composition, one single natural coherent cinematic scene filling the whole frame edge to edge. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a lone silhouette waiting under a single sodium streetlight on an empty wet sidewalk at night. gentle floating camera drift, driving energy, smooth cinematic camera motion, the subject stays off to the left, the camera holds a steady framing of the single continuous scene, no text, no split screen.",
       "motion": "drift",
       "transition": "crossfade",
+      "textAnchor": "right",
       "seed": 66410
     },
     {
@@ -67,10 +71,11 @@
       "start": 20,
       "end": 25.28,
       "segmentLabel": "verse",
-      "imagePrompt": "looking down a deserted wet city avenue at night, glowing neon signs reflected in puddles, no people. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "looking down a deserted wet city avenue at night, glowing neon signs reflected in puddles, no people. gentle floating camera drift, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "looking down a deserted wet city avenue at night, glowing neon signs reflected in puddles, no people. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "looking down a deserted wet city avenue at night, glowing neon signs reflected in puddles, no people. gentle floating camera drift, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "drift",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66411
     },
     {
@@ -78,10 +83,11 @@
       "start": 25.28,
       "end": 30,
       "segmentLabel": "verse",
-      "imagePrompt": "a young man sitting slumped on the edge of a bed in a dark room, faint blue city glow through window blinds. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a young man sitting slumped on the edge of a bed in a dark room, faint blue city glow through window blinds. gentle floating camera drift, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a young man sitting slumped on the edge of a bed in a dark room, faint blue city glow through window blinds. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a young man sitting slumped on the edge of a bed in a dark room, faint blue city glow through window blinds. gentle floating camera drift, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "drift",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66412
     },
     {
@@ -89,10 +95,11 @@
       "start": 30,
       "end": 34.92,
       "segmentLabel": "pre_chorus",
-      "imagePrompt": "rain streaming down a parked car windshield at night, soft blurred neon bokeh beyond the glass. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "rain streaming down a parked car windshield at night, soft blurred neon bokeh beyond the glass. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "rain streaming down a parked car windshield at night, soft blurred neon bokeh beyond the glass. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "rain streaming down a parked car windshield at night, soft blurred neon bokeh beyond the glass. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "slow-push",
       "transition": "flash",
+      "textAnchor": "center",
       "seed": 66413
     },
     {
@@ -100,10 +107,11 @@
       "start": 34.92,
       "end": 40,
       "segmentLabel": "pre_chorus",
-      "imagePrompt": "a single hand resting on a thick stack of bills on a table, warm desk lamp, shallow focus. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a single hand resting on a thick stack of bills on a table, warm desk lamp, shallow focus. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a single hand resting on a thick stack of bills on a table, warm desk lamp, shallow focus. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a single hand resting on a thick stack of bills on a table, warm desk lamp, shallow focus. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "slow-push",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66414
     },
     {
@@ -111,10 +119,11 @@
       "start": 40,
       "end": 45,
       "segmentLabel": "chorus",
-      "imagePrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "slow-push",
       "transition": "flash",
+      "textAnchor": "center",
       "seed": 66415
     },
     {
@@ -122,10 +131,11 @@
       "start": 45,
       "end": 50,
       "segmentLabel": "chorus",
-      "imagePrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "slow-push",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66416
     },
     {
@@ -133,10 +143,11 @@
       "start": 50,
       "end": 55.4,
       "segmentLabel": "chorus",
-      "imagePrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "slow-push",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66417
     },
     {
@@ -144,10 +155,11 @@
       "start": 55.4,
       "end": 60,
       "segmentLabel": "chorus",
-      "imagePrompt": "a lone silhouette waiting under a single sodium streetlight on an empty wet sidewalk at night. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a lone silhouette waiting under a single sodium streetlight on an empty wet sidewalk at night. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a lone silhouette waiting under a single sodium streetlight on an empty wet sidewalk at night. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a lone silhouette waiting under a single sodium streetlight on an empty wet sidewalk at night. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "slow-push",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66418
     },
     {
@@ -155,10 +167,11 @@
       "start": 60,
       "end": 65.06,
       "segmentLabel": "interlude",
-      "imagePrompt": "looking down a deserted wet city avenue at night, glowing neon signs reflected in puddles, no people. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "looking down a deserted wet city avenue at night, glowing neon signs reflected in puddles, no people. subtle handheld sway, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "looking down a deserted wet city avenue at night, glowing neon signs reflected in puddles, no people. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "looking down a deserted wet city avenue at night, glowing neon signs reflected in puddles, no people. subtle handheld sway, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "sway",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66419
     },
     {
@@ -166,10 +179,11 @@
       "start": 65.06,
       "end": 70,
       "segmentLabel": "interlude",
-      "imagePrompt": "a young man sitting slumped on the edge of a bed in a dark room, faint blue city glow through window blinds. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a young man sitting slumped on the edge of a bed in a dark room, faint blue city glow through window blinds. subtle handheld sway, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a young man sitting slumped on the edge of a bed in a dark room, faint blue city glow through window blinds. the main subject placed off to the left side of the frame using rule-of-thirds composition, one single natural coherent cinematic scene filling the whole frame edge to edge. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a young man sitting slumped on the edge of a bed in a dark room, faint blue city glow through window blinds. subtle handheld sway, driving energy, smooth cinematic camera motion, the subject stays off to the left, the camera holds a steady framing of the single continuous scene, no text, no split screen.",
       "motion": "sway",
       "transition": "crossfade",
+      "textAnchor": "right",
       "seed": 66420
     },
     {
@@ -177,10 +191,11 @@
       "start": 70,
       "end": 74.68,
       "segmentLabel": "verse",
-      "imagePrompt": "rain streaming down a parked car windshield at night, soft blurred neon bokeh beyond the glass. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "rain streaming down a parked car windshield at night, soft blurred neon bokeh beyond the glass. gentle floating camera drift, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "rain streaming down a parked car windshield at night, soft blurred neon bokeh beyond the glass. the main subject placed off to the right side of the frame using rule-of-thirds composition, one single natural coherent cinematic scene filling the whole frame edge to edge. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "rain streaming down a parked car windshield at night, soft blurred neon bokeh beyond the glass. gentle floating camera drift, driving energy, smooth cinematic camera motion, the subject stays off to the right, the camera holds a steady framing of the single continuous scene, no text, no split screen.",
       "motion": "drift",
       "transition": "crossfade",
+      "textAnchor": "left",
       "seed": 66421
     },
     {
@@ -188,10 +203,11 @@
       "start": 74.68,
       "end": 80,
       "segmentLabel": "verse",
-      "imagePrompt": "a single hand resting on a thick stack of bills on a table, warm desk lamp, shallow focus. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a single hand resting on a thick stack of bills on a table, warm desk lamp, shallow focus. gentle floating camera drift, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a single hand resting on a thick stack of bills on a table, warm desk lamp, shallow focus. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a single hand resting on a thick stack of bills on a table, warm desk lamp, shallow focus. gentle floating camera drift, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "drift",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66422
     },
     {
@@ -199,10 +215,11 @@
       "start": 80,
       "end": 85,
       "segmentLabel": "verse",
-      "imagePrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. gentle floating camera drift, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. the main subject placed off to the left side of the frame using rule-of-thirds composition, one single natural coherent cinematic scene filling the whole frame edge to edge. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. gentle floating camera drift, driving energy, smooth cinematic camera motion, the subject stays off to the left, the camera holds a steady framing of the single continuous scene, no text, no split screen.",
       "motion": "drift",
       "transition": "crossfade",
+      "textAnchor": "right",
       "seed": 66423
     },
     {
@@ -210,10 +227,11 @@
       "start": 85,
       "end": 90,
       "segmentLabel": "verse",
-      "imagePrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. gentle floating camera drift, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. gentle floating camera drift, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "drift",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66424
     },
     {
@@ -221,10 +239,11 @@
       "start": 90,
       "end": 95,
       "segmentLabel": "bridge",
-      "imagePrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. subtle handheld sway, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. subtle handheld sway, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "sway",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66425
     },
     {
@@ -232,10 +251,11 @@
       "start": 95,
       "end": 100,
       "segmentLabel": "bridge",
-      "imagePrompt": "a lone silhouette waiting under a single sodium streetlight on an empty wet sidewalk at night. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a lone silhouette waiting under a single sodium streetlight on an empty wet sidewalk at night. subtle handheld sway, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a lone silhouette waiting under a single sodium streetlight on an empty wet sidewalk at night. the main subject placed off to the left side of the frame using rule-of-thirds composition, one single natural coherent cinematic scene filling the whole frame edge to edge. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a lone silhouette waiting under a single sodium streetlight on an empty wet sidewalk at night. subtle handheld sway, driving energy, smooth cinematic camera motion, the subject stays off to the left, the camera holds a steady framing of the single continuous scene, no text, no split screen.",
       "motion": "sway",
       "transition": "crossfade",
+      "textAnchor": "right",
       "seed": 66426
     },
     {
@@ -243,10 +263,11 @@
       "start": 100,
       "end": 104.82,
       "segmentLabel": "chorus",
-      "imagePrompt": "looking down a deserted wet city avenue at night, glowing neon signs reflected in puddles, no people. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "looking down a deserted wet city avenue at night, glowing neon signs reflected in puddles, no people. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "looking down a deserted wet city avenue at night, glowing neon signs reflected in puddles, no people. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "looking down a deserted wet city avenue at night, glowing neon signs reflected in puddles, no people. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "slow-push",
       "transition": "flash",
+      "textAnchor": "center",
       "seed": 66427
     },
     {
@@ -254,10 +275,11 @@
       "start": 104.82,
       "end": 109.64,
       "segmentLabel": "chorus",
-      "imagePrompt": "a young man sitting slumped on the edge of a bed in a dark room, faint blue city glow through window blinds. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a young man sitting slumped on the edge of a bed in a dark room, faint blue city glow through window blinds. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a young man sitting slumped on the edge of a bed in a dark room, faint blue city glow through window blinds. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a young man sitting slumped on the edge of a bed in a dark room, faint blue city glow through window blinds. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "slow-push",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66428
     },
     {
@@ -265,10 +287,11 @@
       "start": 109.64,
       "end": 115,
       "segmentLabel": "chorus",
-      "imagePrompt": "rain streaming down a parked car windshield at night, soft blurred neon bokeh beyond the glass. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "rain streaming down a parked car windshield at night, soft blurred neon bokeh beyond the glass. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "rain streaming down a parked car windshield at night, soft blurred neon bokeh beyond the glass. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "rain streaming down a parked car windshield at night, soft blurred neon bokeh beyond the glass. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "slow-push",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66429
     },
     {
@@ -276,10 +299,11 @@
       "start": 115,
       "end": 120,
       "segmentLabel": "chorus",
-      "imagePrompt": "a single hand resting on a thick stack of bills on a table, warm desk lamp, shallow focus. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a single hand resting on a thick stack of bills on a table, warm desk lamp, shallow focus. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "a single hand resting on a thick stack of bills on a table, warm desk lamp, shallow focus. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a single hand resting on a thick stack of bills on a table, warm desk lamp, shallow focus. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "slow-push",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66430
     },
     {
@@ -287,10 +311,11 @@
       "start": 120,
       "end": 125.3,
       "segmentLabel": "outro",
-      "imagePrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. slow camera pull-back revealing the wider scene, driving energy, smooth cinematic camera motion, no text, no split screen.",
-      "motion": "pull-back",
+      "imagePrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. the main subject placed off to the right side of the frame using rule-of-thirds composition, one single natural coherent cinematic scene filling the whole frame edge to edge. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a weary young man walking alone down a rain-soaked neon city street at night, wet asphalt mirror reflections, cinematic. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, the subject stays off to the right, the camera holds a steady framing of the single continuous scene, no text, no split screen.",
+      "motion": "slow-push",
       "transition": "crossfade",
+      "textAnchor": "left",
       "seed": 66431
     },
     {
@@ -298,10 +323,11 @@
       "start": 125.3,
       "end": 131.34,
       "segmentLabel": "outro",
-      "imagePrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. slow camera pull-back revealing the wider scene, driving energy, smooth cinematic camera motion, no text, no split screen.",
-      "motion": "pull-back",
+      "imagePrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. the main subject placed off to the left side of the frame using rule-of-thirds composition, one single natural coherent cinematic scene filling the whole frame edge to edge. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "a dim cramped apartment interior, one wooden table covered with scattered unpaid paperwork and a single cold mug, moody low light. slow cinematic push-in toward the subject, driving energy, smooth cinematic camera motion, the subject stays off to the left, the camera holds a steady framing of the single continuous scene, no text, no split screen.",
+      "motion": "slow-push",
       "transition": "crossfade",
+      "textAnchor": "right",
       "seed": 66432
     },
     {
@@ -309,10 +335,11 @@
       "start": 131.34,
       "end": 136.87997916666666,
       "segmentLabel": "outro",
-      "imagePrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
-      "videoPrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. slow camera pull-back revealing the wider scene, driving energy, smooth cinematic camera motion, no text, no split screen.",
+      "imagePrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. balanced centered composition, one single natural coherent cinematic scene filling the whole frame. gritty cinematic urban photography, moody low-key lighting, heavy film grain, shallow depth of field, desaturated with warm amber highlights, anamorphic, photorealistic. cinematic film still, single coherent shot, no split screen, no text, no watermark.",
+      "videoPrompt": "extreme close-up of a tired young man's face half-lit by flickering neon through a rain-streaked window. slow camera pull-back revealing the wider scene, driving energy, smooth cinematic camera motion, balanced framing held steady through the camera move, no text, no split screen.",
       "motion": "pull-back",
       "transition": "crossfade",
+      "textAnchor": "center",
       "seed": 66433
     }
   ]

@@ -59,7 +59,7 @@ async function main() {
     assets = await generateAssets(storyboard, tier, id, limit);
   }
 
-  const inputProps: RenderProps = { timeline, storyboard, tier, audioSrc, assets };
+  const inputProps: RenderProps = { timeline, storyboard, tier, audioSrc, assets, title: args.title };
 
   // [3] render
   console.log(`[make] bundling Remotion project...`);
